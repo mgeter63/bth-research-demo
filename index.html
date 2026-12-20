@@ -3,27 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Beyond the Hairline — Research Platform Demo</title>
+<title>Beyond the Hairline | Registry Demo</title>
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=DM+Sans:wght@300;400;500;600;700&family=Lora:ital@1&display=swap" rel="stylesheet">
 <style>
 :root {
-  --plum: #4A235A;
-  --plum-dark: #3A1B47;
-  --gold: #C9A227;
-  --gold-light: #F4E9C4;
-  --cream: #FBF8F1;
-  --sand: #4A4553;
+  --plum: #14213D;
+  --plum-dark: #0E1830;
+  --gold: #C9CED6;
+  --gold-light: #EEF0F3;
+  --cream: #F7F8FA;
+  --sand: #4A5160;
   --white: #FFFFFF;
   --bg: #FFFFFF;
-  --dark: #1F1A24;
-  --gray: #4A4553;
-  --border: #DDD6E3;
-  --tint: #F4EEF7;
-  --green: #2E7D32;
-  --red: #C62828;
-  --amber: #F57F17;
+  --dark: #1B2333;
+  --gray: #4A5160;
+  --border: #D9DDE3;
+  --tint: #F1F3F6;
+  --green: #14213D;
+  --red: #14213D;
+  --amber: #14213D;
 }
-html { background: #F3F0F5; }
+html { background: #F2F4F7; }
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 body {
   font-family: 'DM Sans', sans-serif;
@@ -32,7 +32,7 @@ body {
   max-width: 480px;
   margin: 0 auto;
   min-height: 100vh;
-  box-shadow: 0 0 24px rgba(58,27,71,0.08);
+  box-shadow: 0 0 24px rgba(14,24,48,0.08);
 }
 
 /* ── HEADER ── */
@@ -62,7 +62,7 @@ body {
 /* ── PROGRESS BAR ── */
 .progress-strip {
   height: 3px;
-  background: rgba(74,35,90,0.15);
+  background: rgba(20,33,61,0.15);
   position: relative;
 }
 .progress-fill-strip {
@@ -130,7 +130,7 @@ body {
   padding: 18px;
   margin-bottom: 13px;
   border: 1px solid var(--border);
-  box-shadow: 0 1px 6px rgba(74,35,90,0.06);
+  box-shadow: 0 1px 6px rgba(20,33,61,0.06);
 }
 .card-title {
   font-size: 12px;
@@ -190,7 +190,7 @@ select:focus, input:focus { border-color: var(--plum); background-color: var(--w
 }
 .check-item.selected {
   border-color: var(--plum);
-  background: rgba(74,35,90,0.05);
+  background: rgba(20,33,61,0.05);
 }
 .check-box {
   width: 20px;
@@ -229,7 +229,7 @@ input[type="range"] {
   appearance: none;
   height: 8px;
   border-radius: 6px;
-  background: linear-gradient(90deg, #4CAF50, #FFC107, #F44336);
+  background: #14213D;
   outline: none;
   border: none;
   padding: 0;
@@ -364,25 +364,26 @@ input[type="range"]::-moz-range-thumb {
   font-weight: 700;
   margin-top: 5px;
 }
-.b-minimal { background: #E8F5E9; color: #1B5E20; }
-.b-mild { background: #FFF4D6; color: #6B4700; }
-.b-moderate { background: #FBEBC8; color: #6B4700; }
-.b-significant { background: #FFE6D3; color: #8A3600; }
-.b-severe { background: #FDE7E7; color: #B71C1C; }
-.score-bar-track { background: #ECE6F0; border-radius: 4px; height: 7px; overflow: hidden; margin-bottom: 6px; }
+.b-minimal { background: #EEF0F3; color: #14213D; }
+.b-mild { background: #EEF0F3; color: #14213D; }
+.b-moderate { background: #C9CED6; color: #14213D; }
+.b-significant { background: #14213D; color: #FFFFFF; }
+.b-severe { background: #14213D; color: #FFFFFF; }
+.score-bar-track { background: #E9ECF0; border-radius: 4px; height: 7px; overflow: hidden; margin-bottom: 6px; }
 .score-bar-fill { height: 100%; background: var(--plum); border-radius: 4px; transition: width 0.9s ease; }
 .score-interp { font-size: 12px; color: var(--gray); font-style: italic; }
 
 .phq-flag {
-  background: rgba(198,40,40,0.08);
-  border: 1px solid rgba(198,40,40,0.3);
-  border-radius: 12px;
-  padding: 13px 14px;
-  margin-bottom: 13px;
   display: none;
+  background: var(--tint);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--plum);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
 }
-.phq-flag-title { font-size: 12px; font-weight: 700; color: var(--red); margin-bottom: 4px; }
-.phq-flag-body { font-size: 11px; color: #B71C1C; line-height: 1.5; }
+.phq-flag-title { font-size: 13px; font-weight: 700; color: var(--plum); margin-bottom: 4px; }
+.phq-flag-body { font-size: 12px; color: var(--dark); line-height: 1.5; }
 
 .data-card {
   background: var(--white);
@@ -448,7 +449,7 @@ input[type="range"]::-moz-range-thumb {
 .bar-row { margin-bottom: 9px; }
 .bar-row:last-child { margin-bottom: 0; }
 .bar-lbl { display: flex; justify-content: space-between; font-size: 10px; color: var(--sand); margin-bottom: 3px; }
-.bar-track { background: #ECE6F0; border-radius: 3px; height: 5px; overflow: hidden; }
+.bar-track { background: #E9ECF0; border-radius: 3px; height: 5px; overflow: hidden; }
 .bar-fill { height: 100%; border-radius: 3px; }
 
 .possible-card {
@@ -479,7 +480,7 @@ input[type="range"]::-moz-range-thumb {
 .spinner {
   width: 44px;
   height: 44px;
-  border: 4px solid rgba(212,175,55,0.25);
+  border: 4px solid rgba(201,206,214,0.25);
   border-top-color: var(--gold);
   border-radius: 50%;
   animation: spin 0.75s linear infinite;
@@ -493,7 +494,7 @@ input[type="range"]::-moz-range-thumb {
 
 <div class="hdr">
   <div class="hdr-logo">Beyond the Hairline</div>
-  <div class="hdr-badge">Research Demo</div>
+  <div class="hdr-badge">Registry Demo</div>
 </div>
 <div class="progress-strip">
   <div class="progress-fill-strip" id="prog" style="width:0%"></div>
@@ -512,8 +513,8 @@ input[type="range"]::-moz-range-thumb {
 
   <div class="intro-hero">
     <div class="intro-title">Beyond the Hairline</div>
-    <div class="intro-tag">Research Platform Demo</div>
-    <div class="intro-desc">A four-step experience — enter data the way a patient would, then see exactly what the dermatologist and researcher receive.</div>
+    <div class="intro-tag">Registry Demo</div>
+    <div class="intro-desc">A four-step experience: enter data the way a participant would, then see the registry summary and what participants gain.</div>
   </div>
 
   <div class="intro-body">
@@ -521,33 +522,33 @@ input[type="range"]::-moz-range-thumb {
       <h3>What You Will Experience</h3>
       <div class="flow-item">
         <div class="flow-num">1</div>
-        <div class="flow-text"><strong>Patient Entry</strong> — Complete a brief clinical check-in the way a patient would between appointments. Takes approximately 60 seconds.</div>
+        <div class="flow-text"><strong>Participant Entry</strong>: complete a brief check-in the way a participant would between appointments. Takes approximately 60 seconds.</div>
       </div>
       <div class="flow-item">
         <div class="flow-num">2</div>
-        <div class="flow-text"><strong>Hair Profile</strong> — Add identity, styling practices, current treatment, and when hair loss began.</div>
+        <div class="flow-text"><strong>Who You Are</strong>: add how you identify and when your hair loss began.</div>
       </div>
       <div class="flow-item">
         <div class="flow-num">3</div>
-        <div class="flow-text"><strong>Researcher Output</strong> — See the structured data output — BTH-QoL score, mood check-in result, de-identified data fields, and population-level statistics.</div>
+        <div class="flow-text"><strong>Registry Summary</strong>: see what the program sees after a participant completes the registry.</div>
       </div>
       <div class="flow-item">
         <div class="flow-num">4</div>
-        <div class="flow-text"><strong>What This Makes Possible</strong> — The research infrastructure this field has been missing — now built.</div>
+        <div class="flow-text"><strong>What This Makes Possible</strong>: what a participant gets from the free registry.</div>
       </div>
     </div>
 
     <div class="info-block">
       <h3>About This Demo</h3>
-      <p>No information you enter is collected, stored, or transmitted. This is a secure interactive preview of the Beyond the Hairline research platform. Population data shown is for demonstration purposes.</p>
+      <p>No information you enter is collected, stored, or transmitted. This is a secure interactive preview of the Beyond the Hairline registry. Sample values are for demonstration purposes.</p>
     </div>
 
-    <button class="btn btn-plum" onclick="go('patient')">Begin Demo — Patient Entry →</button>
+    <button class="btn btn-plum" onclick="go('patient')">Begin Demo: Participant Entry →</button>
   </div>
 </div>
 
 <!-- ══════════════════════
-     SCREEN 2 — PATIENT
+     SCREEN 2 — PARTICIPANT
 ══════════════════════ -->
 <div class="screen" id="s-patient">
   <div class="steps">
@@ -558,83 +559,213 @@ input[type="range"]::-moz-range-thumb {
   </div>
 
   <div class="screen-head dark">
-    <div class="view-tag light">Step 1 of 4 — Patient Entry</div>
-    <div class="screen-title white">Today's Clinical Check-In</div>
+    <div class="view-tag light">Step 1 of 4 — Participant Entry</div>
+    <div class="screen-title white">Today's Check-In</div>
     <div class="screen-sub sand">Entering data between appointments</div>
   </div>
 
   <div class="body-pad">
 
-    <!-- SYMPTOM CHECKLIST -->
+    <!-- YOUR SYMPTOMS: same names and rating as the registry -->
     <div class="card">
-      <div class="card-title">Scalp Symptoms — Select All That Apply</div>
-      <div class="checklist">
-        <div class="check-item" onclick="toggleCheck(this,'Pruritus (Itching)')">
-          <div class="check-box"></div>
-          <div class="check-label">Pruritus<div class="check-sub">Itching of the scalp</div></div>
+      <div class="card-title">Your Symptoms</div>
+      <span class="field-label">Which of these symptoms do you have today?</span>
+      <p style="font-size:12px;color:#4A5160;margin:4px 0 10px;line-height:1.5;">For each symptom you have, choose how strong it is. If you have none of them, tap &ldquo;None of these.&rdquo;</p>
+      <div id="symList">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Burning</div>
+          <select class="sym-q" data-name="Burning" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
-        <div class="check-item" onclick="toggleCheck(this,'Burning / Heat Sensation')">
-          <div class="check-box"></div>
-          <div class="check-label">Burning / Heat Sensation<div class="check-sub">Warmth or burning on the scalp</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Itching</div>
+          <select class="sym-q" data-name="Itching" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
-        <div class="check-item" onclick="toggleCheck(this,'Tenderness / Scalp Pain')">
-          <div class="check-box"></div>
-          <div class="check-label">Tenderness / Scalp Pain<div class="check-sub">Pain on touch or pressure</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Tingling / Crawling</div>
+          <select class="sym-q" data-name="Tingling / Crawling" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
-        <div class="check-item" onclick="toggleCheck(this,'Tightness / Tension')">
-          <div class="check-box"></div>
-          <div class="check-label">Tightness / Tension<div class="check-sub">Feeling of scalp tightness</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Scalp Pain</div>
+          <select class="sym-q" data-name="Scalp Pain" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
-        <div class="check-item" onclick="toggleCheck(this,'Stinging / Sharp Sensation')">
-          <div class="check-box"></div>
-          <div class="check-label">Stinging / Sharp Sensation<div class="check-sub">Acute stinging or pins and needles</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Redness</div>
+          <select class="sym-q" data-name="Redness" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
-        <div class="check-item" onclick="toggleCheck(this,'No Symptoms Today')">
-          <div class="check-box"></div>
-          <div class="check-label">No Symptoms Today<div class="check-sub">Symptom-free at time of entry</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Tenderness</div>
+          <select class="sym-q" data-name="Tenderness" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Bumps</div>
+          <select class="sym-q" data-name="Bumps" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Pustules</div>
+          <select class="sym-q" data-name="Pustules" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Blisters</div>
+          <select class="sym-q" data-name="Blisters" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Scaling / Flaking</div>
+          <select class="sym-q" data-name="Scaling / Flaking" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Scabs / Crusting</div>
+          <select class="sym-q" data-name="Scabs / Crusting" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Oozing / Draining</div>
+          <select class="sym-q" data-name="Oozing / Draining" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Increased Shedding</div>
+          <select class="sym-q" data-name="Increased Shedding" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Widening Part</div>
+          <select class="sym-q" data-name="Widening Part" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">Crown Thinning</div>
+          <select class="sym-q" data-name="Crown Thinning" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F5;">
+          <div style="font-size:13px;color:#1B2333;flex:1;">New or Expanding Bald Spot</div>
+          <select class="sym-q" data-name="New or Expanding Bald Spot" onchange="symChanged()" style="width:132px;flex-shrink:0;margin:0;">
+            <option value="0">Not present</option>
+            <option value="1">Mild</option>
+            <option value="2">Moderate</option>
+            <option value="3">Severe</option>
+            <option value="4">Extreme</option>
+          </select>
         </div>
       </div>
-
-      <span class="field-label">Symptom Severity (0 = None — 10 = Most Severe)</span>
-      <div style="margin:12px 0;">
-        <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--gray);margin-bottom:6px;">
-          <span>None (0)</span><span>Mild (3-4)</span><span>Moderate (5-6)</span><span>Severe (10)</span>
-        </div>
-        <input type="range" min="0" max="10" value="0" id="sev"
-          style="width:100%;-webkit-appearance:none;appearance:none;height:10px;border-radius:5px;background:linear-gradient(90deg,#4CAF50,#FFC107,#F44336);outline:none;border:none;padding:0;margin:0;display:block;cursor:default;pointer-events:none;"
-          readonly>
-        <style>
-          #sev::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;background:#3A1B47;border:3px solid #D4AF37;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,0.3);}
-          #sev::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#3A1B47;border:3px solid #D4AF37;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,0.3);}
-        </style>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;">
-          <div style="font-size:32px;font-weight:700;color:#4A235A;line-height:1;" id="sevVal">0</div>
-          <div style="font-size:12px;color:#4A4553;text-align:right;max-width:200px;" id="sevTxt">No symptoms reported</div>
-        </div>
-        <div style="text-align:center;font-size:11px;color:var(--gray);margin-top:6px;font-style:italic;">Score updates automatically based on symptoms selected</div>
-      </div>
+      <button type="button" id="symNoneBtn" onclick="chooseNoSymptoms()" style="width:100%;margin-top:12px;padding:12px;background:#FFFFFF;color:#14213D;border:1.5px solid #D9DDE3;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;">None of these</button>
     </div>
 
-    <!-- PATTERN ONLY -->
+    <!-- HOW OFTEN, AND BETTER OR WORSE -->
     <div class="card">
-      <div class="card-title">Symptom Pattern</div>
-      <span class="field-label">How Often Do Your Symptoms Come and Go?</span>
-      <select id="pattern">
+      <div class="card-title">Your Condition</div>
+      <span class="field-label">How often do your symptoms occur?</span>
+      <select id="symFreq">
         <option value="">-- Select --</option>
-        <option>Constant — persistent throughout the day</option>
-        <option>Intermittent — episodic with remission periods</option>
-        <option>Progressive improvement over time</option>
-        <option>Progressive worsening over time</option>
-        <option>Variable / difficult to characterize</option>
+        <option value="Constant">Constant</option>
+        <option value="Daily">Daily</option>
+        <option value="Several times a week">Several times a week</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Occasionally">Occasionally</option>
+        <option value="Rarely">Rarely</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">Over the past month, my symptoms are:</span>
+      <select id="symTrend">
+        <option value="">-- Select --</option>
+        <option value="Getting better">Getting better</option>
+        <option value="Staying the same">Staying the same</option>
+        <option value="Getting worse">Getting worse</option>
+        <option value="Hard to tell">Hard to tell</option>
       </select>
     </div>
 
-    <!-- BTH-QOL + MOOD CHECK-IN -->
+    <!-- BTH QUALITY OF LIFE + EMOTIONAL WELLBEING -->
     <div class="card">
-      <div class="card-title">BTH Quality of Life Index — Adapted from standard quality-of-life measures</div>
+      <div class="card-title">BTH Quality of Life Score: ten sample questions, 0 to 30</div>
 
-      <span class="field-label">Has your condition affected your self-image, daily activities, or relationships this week?</span>
-      <select id="q1" onchange="calcQoL()">
+      <span class="field-label">1. Has your scalp condition affected how you feel about yourself this week?</span>
+      <select id="qol1" class="qol-q" onchange="calcQoL()">
         <option value="">-- Select --</option>
         <option value="0">Not at all</option>
         <option value="1">A little</option>
@@ -642,29 +773,104 @@ input[type="range"]::-moz-range-thumb {
         <option value="3">A lot</option>
       </select>
 
-      <span class="field-label" style="margin-top:20px;padding-top:12px;border-top:1px dashed var(--border);display:block;">Mood check-in</span>
-      <span class="field-label" style="margin-top:8px;">Over the last two weeks, have you felt down, hopeless, or like things will not get better?</span>
-      <select id="phq1" onchange="calcQoL()">
+      <span class="field-label" style="margin-top:14px;">2. Did you avoid any social situations this week because of your hair or scalp?</span>
+      <select id="qol2" class="qol-q" onchange="calcQoL()">
         <option value="">-- Select --</option>
-        <option value="0">Not at all</option>
-        <option value="1">Several days</option>
-        <option value="2">More than half the days</option>
-        <option value="3">Nearly every day</option>
+        <option value="0">No</option>
+        <option value="1">Once or twice</option>
+        <option value="2">Several times</option>
+        <option value="3">I have been avoiding people</option>
       </select>
 
-      <span class="field-label">Over the last two weeks, have you had little interest in things you usually enjoy?</span>
+      <span class="field-label" style="margin-top:14px;">3. Has your condition affected your sleep this week?</span>
+      <select id="qol3" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">4. Has your condition affected your work, your daily activities, or how you feel around coworkers?</span>
+      <select id="qol4" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">5. How confident did you feel in your appearance today?</span>
+      <select id="qol5" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Very confident</option>
+        <option value="1">Mostly confident</option>
+        <option value="2">Not very confident</option>
+        <option value="3">Not at all confident</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">6. Has your condition changed the way you dress or style yourself?</span>
+      <select id="qol6" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">7. Has your condition affected your ability to exercise or be physically active?</span>
+      <select id="qol7" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">8. How much have you been worrying about your condition this week?</span>
+      <select id="qol8" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">9. Has your condition affected your intimate relationships or how you feel about yourself in private moments?</span>
+      <select id="qol9" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+        <option value="0">Prefer not to answer</option>
+      </select>
+
+      <span class="field-label" style="margin-top:14px;">10. Has managing your treatment, appointments, products, and routines felt overwhelming or difficult?</span>
+      <select id="qol10" class="qol-q" onchange="calcQoL()">
+        <option value="">-- Select --</option>
+        <option value="0">Not at all</option>
+        <option value="1">A little</option>
+        <option value="2">Quite a bit</option>
+        <option value="3">A lot</option>
+      </select>
+
+      <span class="field-label" style="margin-top:20px;padding-top:12px;border-top:1px dashed var(--border);display:block;">BTH Emotional Wellbeing Score: question 8 plus this question, 0 to 6</span>
+      <span class="field-label" style="margin-top:8px;">How would you rate your overall emotional wellbeing today?</span>
       <select id="phq2" onchange="calcQoL()">
         <option value="">-- Select --</option>
-        <option value="0">Not at all</option>
-        <option value="1">Several days</option>
-        <option value="2">More than half the days</option>
-        <option value="3">Nearly every day</option>
+        <option value="0">Good</option>
+        <option value="1">A bit low</option>
+        <option value="2">Low</option>
+        <option value="3">Very low</option>
       </select>
+
+      <div style="font-size:12px;color:var(--gray);line-height:1.5;margin-top:12px;">If you ever feel you cannot cope, call or text <strong>988</strong> to reach the Suicide and Crisis Lifeline, any time, day or night.</div>
     </div>
 
-    <button class="btn btn-plum" onclick="goToHair()">Continue — Hair Profile →</button>
-    <div style="background:#F4EEF7;border-radius:12px;padding:13px;font-size:12px;color:#3A1B47;text-align:center;margin-top:12px;line-height:1.6;border:1px solid #DDD6E3;">
-      <strong style="color:#3A1B47;">Demo Mode:</strong> No information is collected or stored anywhere.
+    <button class="btn btn-plum" onclick="goToHair()">Continue: Who You Are →</button>
+    <div style="background:#F1F3F6;border-radius:12px;padding:13px;font-size:12px;color:#0E1830;text-align:center;margin-top:12px;line-height:1.6;border:1px solid #D9DDE3;">
+      <strong style="color:#0E1830;">Demo Mode:</strong> No information is collected or stored anywhere.
     </div>
   </div>
 </div>
@@ -681,133 +887,68 @@ input[type="range"]::-moz-range-thumb {
     <div class="step-pip pending"></div>
   </div>
 
-  <div style="background:#FFFFFF;padding:20px 18px 16px;border-bottom:2px solid #C9A227;">
-    <div style="font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#4A235A;margin-bottom:4px;">Step 2 of 4 — Hair Profile</div>
-    <div style="color:#4A235A;font-size:20px;font-weight:700;font-family:'DM Sans',sans-serif;">Hair Profile</div>
-    <div style="color:#4A4553;font-size:12px;margin-top:3px;">Tell us about your hair care history</div>
+  <div style="background:#FFFFFF;padding:20px 18px 16px;border-bottom:2px solid #C9CED6;">
+    <div style="font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#14213D;margin-bottom:4px;">Step 2 of 4: Who You Are</div>
+    <div style="color:#14213D;font-size:20px;font-weight:700;font-family:'DM Sans',sans-serif;">Who You Are</div>
+    <div style="color:#4A5160;font-size:12px;margin-top:3px;">How you identify, and when your hair loss began</div>
   </div>
 
   <div style="padding:16px 18px;background:#FFFFFF;">
 
     <!-- RACE IDENTITY -->
-    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #DDD6E3;">
-      <div style="font-size:12px;font-weight:700;color:#4A235A;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EFE6F3;">How Do You Identify?</div>
-      <p style="font-size:12px;color:#4A4553;margin-bottom:14px;">Select one. Your styling options will update based on your selection.</p>
+    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #D9DDE3;">
+      <div style="font-size:12px;font-weight:700;color:#14213D;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EEF1F5;">How Do You Identify?</div>
+      <p style="font-size:12px;color:#4A5160;margin-bottom:14px;">Select one.</p>
       <div id="raceList" style="display:flex;flex-direction:column;gap:7px;">
-        <div class="check-item" data-sym="Black or African American" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Black or African American</div>
+        <div class="check-item" data-sym="Black or African American" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Black or African American</div>
         </div>
-        <div class="check-item" data-sym="White or Caucasian" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">White or Caucasian</div>
+        <div class="check-item" data-sym="White or Caucasian" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">White or Caucasian</div>
         </div>
-        <div class="check-item" data-sym="Hispanic or Latina" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Hispanic or Latina</div>
+        <div class="check-item" data-sym="Hispanic or Latina" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Hispanic or Latina</div>
         </div>
-        <div class="check-item" data-sym="Asian or Pacific Islander" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Asian or Pacific Islander</div>
+        <div class="check-item" data-sym="Asian or Pacific Islander" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Asian or Pacific Islander</div>
         </div>
-        <div class="check-item" data-sym="Native American or Alaska Native" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Native American or Alaska Native</div>
+        <div class="check-item" data-sym="Native American or Alaska Native" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Native American or Alaska Native</div>
         </div>
-        <div class="check-item" data-sym="Middle Eastern or North African" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Middle Eastern or North African</div>
+        <div class="check-item" data-sym="Middle Eastern or North African" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Middle Eastern or North African</div>
         </div>
-        <div class="check-item" data-sym="Multiracial or Mixed Heritage" onclick="toggleRace(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Multiracial or Mixed Heritage</div>
+        <div class="check-item" data-sym="Multiracial or Mixed Heritage" onclick="toggleRace(this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Multiracial or Mixed Heritage</div>
         </div>
-        <div class="check-item" data-sym="Another identity not listed here" onclick="toggleRace(this);showWriteIn('raceWriteIn',this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">Another identity not listed here</div>
+        <div class="check-item" data-sym="Another identity not listed here" onclick="toggleRace(this);showWriteIn('raceWriteIn',this)" style="border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;transition:all 0.15s;">
+          <div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;"></div>
+          <div style="font-size:13px;color:#1B2333;">Another identity not listed here</div>
         </div>
         <div id="raceWriteIn" style="display:none;margin-top:6px;">
           <input type="text" id="raceOtherText" placeholder="Please describe your identity..." 
-            style="width:100%;padding:11px 14px;border:1.5px solid #4A235A;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;color:#1F1A24;background:#FFFFFF;outline:none;">
-        </div>
-      </div>
-    </div>
-
-    <!-- STYLING PRACTICES — dynamic -->
-    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #DDD6E3;">
-      <div style="font-size:12px;font-weight:700;color:#4A235A;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EFE6F3;">Styling Practices</div>
-      <p style="font-size:12px;color:#4A4553;margin-bottom:14px;">Select all that apply to your regular hair care routine.</p>
-      <div id="styleList" style="display:flex;flex-direction:column;gap:7px;">
-        <p style="font-size:13px;color:#4A4553;font-style:italic;text-align:center;padding:12px 0;">Select your identity above to see relevant styling options.</p>
-      </div>
-    </div>
-
-    <!-- TREATMENT — MULTI SELECT -->
-    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #DDD6E3;">
-      <div style="font-size:12px;font-weight:700;color:#4A235A;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EFE6F3;">Current Treatment</div>
-      <p style="font-size:12px;color:#4A4553;margin-bottom:14px;">Select all treatments you are currently using. Many patients use more than one.</p>
-      <div style="display:flex;flex-direction:column;gap:7px;" id="treatmentList">
-        <div class="check-item" data-tx="Topical corticosteroids" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Topical Corticosteroids</div><div style="font-size:10px;color:#4A4553;">Anti-inflammatory — applied to scalp</div></div>
-        </div>
-        <div class="check-item" data-tx="Topical Minoxidil" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Topical Minoxidil</div><div style="font-size:10px;color:#4A4553;">Applied to scalp to stimulate growth</div></div>
-        </div>
-        <div class="check-item" data-tx="Oral Minoxidil" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Oral Minoxidil</div><div style="font-size:10px;color:#4A4553;">Low-dose pill form</div></div>
-        </div>
-        <div class="check-item" data-tx="Hydroxychloroquine (Plaquenil)" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Hydroxychloroquine (Plaquenil)</div><div style="font-size:10px;color:#4A4553;">Oral anti-inflammatory — pill</div></div>
-        </div>
-        <div class="check-item" data-tx="Topical JAK Inhibitor" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Topical JAK Inhibitor</div><div style="font-size:10px;color:#4A4553;">Applied to scalp</div></div>
-        </div>
-        <div class="check-item" data-tx="Oral JAK Inhibitor" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Oral JAK Inhibitor</div><div style="font-size:10px;color:#4A4553;">Pill form — baricitinib or ritlecitinib</div></div>
-        </div>
-        <div class="check-item" data-tx="Intralesional Steroid Injections" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Intralesional Steroid Injections</div><div style="font-size:10px;color:#4A4553;">Injected directly into scalp by dermatologist</div></div>
-        </div>
-        <div class="check-item" data-tx="Finasteride" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Finasteride</div><div style="font-size:10px;color:#4A4553;">DHT blocker — oral pill</div></div>
-        </div>
-        <div class="check-item" data-tx="Dutasteride" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Dutasteride</div><div style="font-size:10px;color:#4A4553;">DHT blocker — oral pill</div></div>
-        </div>
-        <div class="check-item" data-tx="No current treatment" onclick="toggleTx(this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div style="font-size:13px;color:#1F1A24;">No current treatment</div>
-        </div>
-        <div class="check-item" data-tx="Other" onclick="toggleTx(this);showWriteIn('txWriteIn',this)" style="border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;">
-          <div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;"></div>
-          <div><div style="font-size:13px;color:#1F1A24;">Other treatment</div><div style="font-size:10px;color:#4A4553;">Supplement, herbal, alternative therapy</div></div>
-        </div>
-        <div id="txWriteIn" style="display:none;margin-top:6px;">
-          <input type="text" id="txOtherText" placeholder="Please describe your treatment..." 
-            style="width:100%;padding:11px 14px;border:1.5px solid #4A235A;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;color:#1F1A24;background:#FFFFFF;outline:none;">
+            style="width:100%;padding:11px 14px;border:1.5px solid #14213D;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;color:#1B2333;background:#FFFFFF;outline:none;">
         </div>
       </div>
     </div>
 
     <!-- ONSET DATE -->
-    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #DDD6E3;">
-      <div style="font-size:12px;font-weight:700;color:#4A235A;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EFE6F3;">Hair Loss History</div>
-      <label style="display:block;font-size:11px;font-weight:600;color:#4A235A;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:7px;">When Did Your Hair Loss Begin?</label>
-      <input type="date" id="hairOnset" style="width:100%;padding:12px 14px;border:1.5px solid #DDD6E3;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:14px;background:#FFFFFF;color:#1F1A24;outline:none;">
+    <div style="background:#FFFFFF;border-radius:14px;padding:18px;margin-bottom:14px;border:1px solid #D9DDE3;">
+      <div style="font-size:12px;font-weight:700;color:#14213D;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #EEF1F5;">Your Condition</div>
+      <label style="display:block;font-size:11px;font-weight:600;color:#14213D;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:7px;">When Did Your Hair Loss Begin?</label>
+      <input type="date" id="hairOnset" style="width:100%;padding:12px 14px;border:1.5px solid #D9DDE3;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:14px;background:#FFFFFF;color:#1B2333;outline:none;">
     </div>
 
-    <button onclick="submitEntry()" style="width:100%;padding:16px;background:#4A235A;color:#FFFFFF;border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;margin-top:4px;">Submit — View Research Output →</button>
-    <div style="background:#FFFFFF;border-radius:12px;padding:13px;font-size:11px;color:#4A4553;text-align:center;margin-top:10px;line-height:1.6;border:1px solid #DDD6E3;">
-      <strong style="color:#4A235A;">Demo:</strong> No information is collected or stored anywhere.
+    <button onclick="submitEntry()" style="width:100%;padding:16px;background:#14213D;color:#FFFFFF;border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;margin-top:4px;">Submit: See Registry Summary →</button>
+    <div style="background:#FFFFFF;border-radius:12px;padding:13px;font-size:11px;color:#4A5160;text-align:center;margin-top:10px;line-height:1.6;border:1px solid #D9DDE3;">
+      <strong style="color:#14213D;">Demo:</strong> No information is collected or stored anywhere.
     </div>
   </div>
 </div>
@@ -821,9 +962,9 @@ input[type="range"]::-moz-range-thumb {
   </div>
 
   <div class="screen-head">
-    <div class="view-tag dark-tag">Step 3 of 4 — Dermatologist & Researcher View</div>
-    <div class="screen-title plum">Structured Research Output</div>
-    <div class="screen-sub gray">What the platform generates from a single patient entry</div>
+    <div class="view-tag dark-tag">Step 3 of 4: Registry Summary</div>
+    <div class="screen-title plum">Registry Summary</div>
+    <div class="screen-sub gray">What the program sees after a participant completes the registry.</div>
   </div>
 
   <div class="body-pad">
@@ -832,82 +973,41 @@ input[type="range"]::-moz-range-thumb {
     <div class="score-hero">
       <div class="score-row-top">
         <div class="score-block">
-          <div class="score-lbl">BTH-QoL Score</div>
+          <div class="score-lbl">BTH Quality of Life Score</div>
           <div><span class="score-num" id="outQol">—</span><span class="score-denom"> /30</span></div>
           <div class="score-badge b-minimal" id="outBand">—</div>
         </div>
         <div class="score-block">
-          <div class="score-lbl">Mood Check-In</div>
+          <div class="score-lbl">BTH Emotional Wellbeing Score</div>
           <div><span class="score-num" id="outPhq" style="font-size:36px;">—</span><span class="score-denom"> /6</span></div>
-          <div class="score-badge" id="outPhqBadge" style="background:#E8F5E9;color:#1B5E20;">—</div>
+          <div class="score-badge" id="outPhqBadge" style="background:#EEF0F3;color:#14213D;">—</div>
         </div>
       </div>
       <div style="margin-bottom:5px;">
         <div style="display:flex;justify-content:space-between;font-size:9px;color:var(--sand);margin-bottom:3px;">
-          <span>BTH-QoL Score Progress</span><span id="outPct">—</span>
+          <span>Score progress</span><span id="outPct">—</span>
         </div>
         <div class="score-bar-track"><div class="score-bar-fill" id="outBar" style="width:0%"></div></div>
       </div>
-      <div class="score-interp" id="outInterp">Complete the patient entry to generate scores</div>
+      <div class="score-interp" id="outInterp">Complete the participant entry to see the scores</div>
     </div>
 
-    <!-- MOOD FLAG -->
-    <div class="phq-flag" id="phqFlag">
-      <div class="phq-flag-title">⚠ Mood Check-In Elevated — Score ≥ 3 — Flagged for Follow-Up</div>
-      <div class="phq-flag-body">At this mood check-in score, this patient may benefit from mental health evaluation. This entry has been automatically flagged in the record.</div>
-    </div>
-
-    <!-- STRUCTURED DATA -->
-    <div class="data-card">
-      <div class="data-card-hd">De-Identified Patient Data Record</div>
-      <div class="data-row"><div class="dk">Participant ID</div><div class="dv hi">BTH-2026-0847</div></div>
-      <div class="data-row"><div class="dk">Entry Timestamp</div><div class="dv" id="outDate">—</div></div>
-      <div class="data-row"><div class="dk">Symptoms Reported</div><div class="dv" id="outSymptoms">—</div></div>
-      <div class="data-row"><div class="dk">Severity Score (0-10)</div><div class="dv" id="outSev">—</div></div>
-      <div class="data-row"><div class="dk">Symptom Pattern</div><div class="dv" id="outPattern">—</div></div>
-      <div class="data-row"><div class="dk">QoL Impact</div><div class="dv" id="outQ1">—</div></div>
-      <div class="data-row"><div class="dk">BTH-QoL Total</div><div class="dv hi" id="outQol2">—</div></div>
-      <div class="data-row"><div class="dk">Mood Check-In Item 1</div><div class="dv" id="outP1">—</div></div>
-      <div class="data-row"><div class="dk">Mood Check-In Item 2</div><div class="dv" id="outP2">—</div></div>
-      <div class="data-row"><div class="dk">Mood Check-In Total</div><div class="dv" id="outPhqTotal">—</div></div>
-      <div class="data-row"><div class="dk">Follow-Up Flag</div><div class="dv" id="outFlag">None</div></div>
-      <div class="data-row"><div class="dk">Research Record ID</div><div class="dv hi">BTH-REC-0000847</div></div>
-    </div>
-
-    <!-- HAIR PROFILE DATA CAPTURED -->
+    <!-- PARTICIPANT RECORD -->
     <div class="data-card" id="hairProfileOutput" style="display:block;width:100%;">
-      <div class="data-card-hd">Hair Profile — Structured Data Captured</div>
-      <div style="font-size:12px;color:var(--gray);margin-bottom:12px;font-style:italic;">This data is captured once per patient and updated as their condition changes over time.</div>
-      <div class="data-row"><div class="dk">Race / Ethnicity</div><div class="dv hi" id="outRace">—</div></div>
-      <div class="data-row"><div class="dk">Styling Practices</div><div class="dv" id="outStyle">—</div></div>
-      <div class="data-row"><div class="dk">Current Treatment</div><div class="dv" id="outTreatment">—</div></div>
-      <div class="data-row"><div class="dk">Hair Loss Onset</div><div class="dv" id="outOnset">—</div></div>
-      <div class="data-row"><div class="dk">SA Type / Diagnosis</div><div class="dv hi">Pending dermatologist confirmation</div></div>
-      <div class="data-row"><div class="dk">Product Expenditure</div><div class="dv">Captured at registration</div></div>
-      <div class="data-row"><div class="dk">Provider Relationship</div><div class="dv">Captured at registration</div></div>
+      <div class="data-card-hd">Participant Record</div>
+      <div class="data-row"><div class="dk">Participant ID</div><div class="dv hi">BTH-2026-0847</div></div>
+      <div class="data-row"><div class="dk">Date</div><div class="dv" id="outDate">—</div></div>
+      <div class="data-row"><div class="dk">Symptoms</div><div class="dv" id="outSymptoms">—</div></div>
+      <div class="data-row"><div class="dk">Symptom total</div><div class="dv" id="outSev">—</div></div>
+      <div class="data-row"><div class="dk">How often</div><div class="dv" id="outFreq">—</div></div>
+      <div class="data-row"><div class="dk">Over the past month</div><div class="dv" id="outTrend">—</div></div>
+      <div class="data-row"><div class="dk">Quality-of-life score</div><div class="dv hi" id="outQol2">—</div></div>
+      <div class="data-row"><div class="dk">Emotional wellbeing score</div><div class="dv hi" id="outPhqTotal">—</div></div>
+      <div class="data-row"><div class="dk">Identity</div><div class="dv" id="outRace">—</div></div>
+      <div class="data-row"><div class="dk">When hair loss began</div><div class="dv" id="outOnset">—</div></div>
     </div>
 
-    <!-- POPULATION DATA -->
-    <div class="pop-card">
-      <div class="pop-hd">Platform Research Capability</div>
-      <div style="font-size:12px;color:var(--sand);line-height:1.65;margin-bottom:16px;">As the patient registry grows, researchers gain access to structured longitudinal data across all forms of scarring alopecia — organized by the categories below and ready for population-level analysis.</div>
-      <div style="padding-top:12px;border-top:1px solid rgba(255,255,255,0.1);">
-        <div class="pop-hd" style="margin-bottom:10px;">BTH-QoL Output Categories</div>
-        <div class="bar-row"><div class="bar-lbl"><span>Minimal Impact (0-5)</span><span style="color:var(--plum);font-weight:600;">Captured</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#66BB6A;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>Mild Impact (6-10)</span><span style="color:var(--plum);font-weight:600;">Captured</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#FFD54F;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>Moderate Impact (11-20)</span><span style="color:var(--plum);font-weight:600;">Captured</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--gold);opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>Significant Impact (21-27)</span><span style="color:var(--plum);font-weight:600;">Captured</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#FFAB40;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>Severe Impact (28-30)</span><span style="color:var(--plum);font-weight:600;">Captured</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#EF9A9A;opacity:0.4;"></div></div></div>
-      </div>
-      <div style="padding-top:12px;margin-top:12px;border-top:1px solid rgba(255,255,255,0.1);">
-        <div class="pop-hd" style="margin-bottom:10px;">Scarring Alopecia Types — All Forms Captured</div>
-        <div class="bar-row"><div class="bar-lbl"><span>CCCA — Central Centrifugal Cicatricial Alopecia</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--gold);opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>LPP — Lichen Planopilaris</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#80DEEA;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>FFA — Frontal Fibrosing Alopecia</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#CE93D8;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>DLE — Discoid Lupus Erythematosus</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#A5D6A7;opacity:0.4;"></div></div></div>
-        <div class="bar-row"><div class="bar-lbl"><span>Folliculitis Decalvans / AKN / Other</span></div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#BCAAA4;opacity:0.4;"></div></div></div>
-      </div>
-    </div>
+    <div style="font-size:12px;color:var(--gray);text-align:center;line-height:1.6;padding:4px 6px 14px;">Beyond the Hairline does not diagnose.</div>
 
     <button class="btn btn-plum" onclick="go('possible')">See What This Makes Possible →</button>
   </div>
@@ -925,50 +1025,29 @@ input[type="range"]::-moz-range-thumb {
   </div>
 
   <div class="screen-head dark">
-    <div class="view-tag light">Step 4 of 4 — Research Potential</div>
+    <div class="view-tag light">Step 4 of 4: For Participants</div>
     <div class="screen-title white">What This Makes Possible</div>
-    <div class="screen-sub sand">The infrastructure scarring alopecia research has been missing — now built</div>
+    <div class="screen-sub sand">What a participant gets from the free registry</div>
   </div>
 
   <div class="body-pad">
 
     <div class="possible-card">
-      <div class="possible-title">What Every Patient Entry Generates</div>
-      <div class="possible-item"><div class="possible-dot"></div>A growing, structured, longitudinal patient registry capturing all forms, all races, all genders</div>
-      <div class="possible-item"><div class="possible-dot"></div>Patient-reported outcomes data scored against the BTH-QoL index</div>
-      <div class="possible-item"><div class="possible-dot"></div>Automatic mood check-in with follow-up flags</div>
-      <div class="possible-item"><div class="possible-dot"></div>De-identified population data to support future research partnerships</div>
+      <div class="possible-title">What Every Participant Entry Builds</div>
+      <div class="possible-item"><div class="possible-dot"></div>A growing record of your hair and scalp over time</div>
+      <div class="possible-item"><div class="possible-dot"></div>The BTH Quality of Life Score, 0 to 30</div>
+      <div class="possible-item"><div class="possible-dot"></div>A wellbeing check-in</div>
     </div>
 
     <div class="data-card">
-      <div class="data-card-hd">What a Physician Referral Unlocks</div>
-      <div class="data-row"><div class="dk">At Next Appointment</div><div class="dv hi">Longitudinal patient record — not recall</div></div>
-      <div class="data-row"><div class="dk">For Research</div><div class="dv hi">De-identified population data</div></div>
-      <div class="data-row"><div class="dk">For Grants</div><div class="dv hi">Structured patient-reported data</div></div>
-      <div class="data-row"><div class="dk">For Publications</div><div class="dv hi">Structured, de-identified dataset</div></div>
+      <div class="data-card-hd">What Participants Gain</div>
+      <div class="data-row"><div class="dk">Free 30-day tracking app</div><div class="dv hi">Track your hair loss.</div></div>
+      <div class="data-row"><div class="dk">At next appointment</div><div class="dv hi">A longitudinal participant record, not recall.</div></div>
+      <div class="data-row"><div class="dk">Cranial prosthesis referral</div><div class="dv hi">Participants who need a cranial prosthesis are connected with specialists who fit them.</div></div>
+      <div class="data-row"><div class="dk">Support group</div><div class="dv hi">A monthly online group. The first one is Tuesday, January 12, 2027, at 6 PM Central.</div></div>
     </div>
 
-    <div class="pop-card">
-      <div class="pop-hd">The Infrastructure Gap — Now Filled</div>
-      <div class="flow-item" style="margin-bottom:12px;">
-        <div class="flow-num">❌</div>
-        <div class="flow-text" style="color:var(--sand);">No national scarring alopecia patient registry</div>
-      </div>
-      <div class="flow-item" style="margin-bottom:12px;">
-        <div class="flow-num">❌</div>
-        <div class="flow-text" style="color:var(--sand);">No community-based research infrastructure</div>
-      </div>
-      <div style="border-top:1px solid rgba(74,35,90,0.15);padding-top:14px;margin-top:4px;">
-        <div class="flow-item" style="margin-bottom:12px;">
-          <div class="flow-num" style="background:var(--gold-light);">✓</div>
-          <div class="flow-text"><strong>Beyond the Hairline addresses both</strong> — built independently by a community researcher in Jackson, Mississippi</div>
-        </div>
-        <div class="flow-item" style="margin-bottom:0;">
-          <div class="flow-num" style="background:var(--gold-light);">✓</div>
-          <div class="flow-text"><strong>Built independently</strong> — with a clear vision for where scarring alopecia research needs to go next</div>
-        </div>
-      </div>
-    </div>
+    <div style="font-size:12px;color:var(--gray);text-align:center;line-height:1.6;padding:4px 6px 0;">Beyond the Hairline does not diagnose, treat, or examine scalps.</div>
 
     <div style="text-align:center;padding:16px 0 8px;">
       <div style="font-family:'Italiana',serif;font-size:22px;color:var(--plum);margin-bottom:6px;">Beyond the Hairline</div>
@@ -978,11 +1057,11 @@ input[type="range"]::-moz-range-thumb {
 
     <button class="btn btn-outline" onclick="go('intro')" style="margin-top:8px;">← Start Demo Again</button>
 
-    <div style="background:#F4EEF7;border-radius:12px;padding:16px;font-size:12px;color:#3A1B47;text-align:center;margin-top:10px;line-height:1.8;border:1px solid #DDD6E3;">
-      <strong style="color:#3A1B47;font-weight:700;font-size:13px;">Beyond the Hairline Research Platform</strong><br>
-      <span style="color:#4A4553;">Jackson, Mississippi</span><br>
-      <span style="color:#4A4553;">USPTO Trademark Serial No. 99810808</span><br>
-      <span style="color:#4A4553;font-style:italic;">Demo Mode — No data collected or stored</span>
+    <div style="background:#F1F3F6;border-radius:12px;padding:16px;font-size:12px;color:#0E1830;text-align:center;margin-top:10px;line-height:1.8;border:1px solid #D9DDE3;">
+      <strong style="color:#0E1830;font-weight:700;font-size:13px;">Beyond the Hairline Registry</strong><br>
+      <span style="color:#4A5160;">Jackson, Mississippi</span><br>
+      <span style="color:#4A5160;">USPTO Trademark Serial No. 99810808</span><br>
+      <span style="color:#4A5160;font-style:italic;">Demo Mode, no data collected or stored</span>
     </div>
   </div>
 </div>
@@ -991,12 +1070,13 @@ input[type="range"]::-moz-range-thumb {
 <div class="overlay" id="overlay">
   <div class="spinner"></div>
   <div class="overlay-text">Processing Entry</div>
-  <div class="overlay-sub">Generating research output...</div>
+  <div class="overlay-sub">Preparing the summary...</div>
 </div>
 
 <script>
 // STATE
 let symptoms = [];
+let symptomsNone = false;
 let qolTotal = 0;
 let phqTotal = 0;
 let raceSelections = [];
@@ -1005,7 +1085,10 @@ let treatmentSelections = [];
 
 // RESET DEMO
 function resetDemo() {
-  document.querySelectorAll('select').forEach(function(s) { s.value = ''; });
+  document.querySelectorAll('select').forEach(function(s) { s.value = s.classList.contains('sym-q') ? '0' : ''; });
+  symptomsNone = false;
+  var noneBtn = document.getElementById('symNoneBtn');
+  if(noneBtn) { noneBtn.style.background = '#FFFFFF'; noneBtn.style.color = '#14213D'; noneBtn.style.borderColor = '#D9DDE3'; }
   document.querySelectorAll('.check-item').forEach(function(b) {
     b.classList.remove('selected');
     var box = b.querySelector('.check-box');
@@ -1018,7 +1101,7 @@ function resetDemo() {
   symptoms = []; raceSelections = []; styleSelections = []; treatmentSelections = [];
   qolTotal = 0; phqTotal = 0;
   var styleList = document.getElementById('styleList');
-  if(styleList) styleList.innerHTML = '<p style="font-size:13px;color:#4A4553;font-style:italic;text-align:center;padding:12px 0;">Select your identity above to see relevant styling options.</p>';
+  if(styleList) styleList.innerHTML = '<p style="font-size:13px;color:#4A5160;font-style:italic;text-align:center;padding:12px 0;">Select your identity above to see relevant styling options.</p>';
   var raceWriteIn = document.getElementById('raceWriteIn');
   if(raceWriteIn) raceWriteIn.style.display = 'none';
   var txWriteIn = document.getElementById('txWriteIn');
@@ -1036,7 +1119,7 @@ function go(id) {
 }
 
 // HAIR PROFILE SELECTIONS
-// Race to styling options mapping from real BTH research app
+// Race to styling options mapping from the BTH registry app
 var STYLING_BY_RACE = {
   "Black or African American": ["None","Loose braids","Medium braids","Tight braids","Box braids","Knotless braids","Cornrows","Sisterlocks","Locs","Twists","Bantu knots","TWA or short natural","Crochet styles","Natural unmanipulated","Bun","Other"],
   "White or Caucasian": ["None","Ponytail (loose)","Ponytail (tight)","Bun","Blowout","Natural loose","Other"],
@@ -1054,19 +1137,20 @@ function toggleRace(el) {
   document.querySelectorAll('#raceList .check-item').forEach(function(item) {
     item.classList.remove('selected');
     item.querySelector('.check-box').style.background = '';
-    item.querySelector('.check-box').style.borderColor = '#DDD6E3';
+    item.querySelector('.check-box').style.borderColor = '#D9DDE3';
   });
   el.classList.add('selected');
-  el.querySelector('.check-box').style.background = '#4A235A';
-  el.querySelector('.check-box').style.borderColor = '#4A235A';
-  el.style.borderColor = '#4A235A';
-  el.style.background = '#EFE6F3';
+  el.querySelector('.check-box').style.background = '#14213D';
+  el.querySelector('.check-box').style.borderColor = '#14213D';
+  el.style.borderColor = '#14213D';
+  el.style.background = '#EEF1F5';
   raceSelections = [name];
   styleSelections = [];
   updateStylingOptions(name);
 }
 
 function updateStylingOptions(race) {
+  if(!document.getElementById('styleList')) return;
   var options = STYLING_BY_RACE[race] || ["None","Ponytail (loose)","Bun","Natural loose","Braid","Other"];
   var list = document.getElementById('styleList');
   list.innerHTML = '';
@@ -1080,15 +1164,15 @@ function updateStylingOptions(race) {
     } else {
       div.onclick = function() { toggleStyle(this); };
     }
-    div.style.cssText = 'border:1.5px solid #DDD6E3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;margin-bottom:7px;transition:all 0.15s;';
-    div.innerHTML = '<div class="check-box" style="width:20px;height:20px;border:2px solid #DDD6E3;border-radius:4px;flex-shrink:0;transition:all 0.15s;"></div><div style="font-size:13px;color:#1F1A24;">' + opt + '</div>';
+    div.style.cssText = 'border:1.5px solid #D9DDE3;background:#FFFFFF;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;margin-bottom:7px;transition:all 0.15s;';
+    div.innerHTML = '<div class="check-box" style="width:20px;height:20px;border:2px solid #D9DDE3;border-radius:4px;flex-shrink:0;transition:all 0.15s;"></div><div style="font-size:13px;color:#1B2333;">' + opt + '</div>';
     list.appendChild(div);
   });
   // Add Other write-in at bottom
   var writeDiv = document.createElement('div');
   writeDiv.id = 'styleWriteIn';
   writeDiv.style.cssText = 'display:none;margin-top:6px;';
-  writeDiv.innerHTML = '<input type="text" id="styleOtherText" placeholder="Please describe your styling practice..." style="width:100%;padding:11px 14px;border:1.5px solid #4A235A;border-radius:10px;font-family:DM Sans,sans-serif;font-size:13px;color:#1F1A24;background:#FFFFFF;outline:none;">';
+  writeDiv.innerHTML = '<input type="text" id="styleOtherText" placeholder="Please describe your styling practice..." style="width:100%;padding:11px 14px;border:1.5px solid #14213D;border-radius:10px;font-family:DM Sans,sans-serif;font-size:13px;color:#1B2333;background:#FFFFFF;outline:none;">';
   list.appendChild(writeDiv);
 }
 
@@ -1119,16 +1203,16 @@ function toggleTx(el) {
     document.querySelectorAll('#treatmentList .check-item').forEach(function(item) {
       item.classList.remove('selected');
       var box = item.querySelector('.check-box');
-      if(box) { box.style.background=''; box.style.borderColor='#DDD6E3'; }
-      item.style.borderColor='#DDD6E3';
+      if(box) { box.style.background=''; box.style.borderColor='#D9DDE3'; }
+      item.style.borderColor='#D9DDE3';
       item.style.background='#FFFFFF';
     });
     treatmentSelections = [];
     el.classList.add('selected');
     var box = el.querySelector('.check-box');
-    if(box) { box.style.background='#4A235A'; box.style.borderColor='#4A235A'; }
-    el.style.borderColor='#4A235A';
-    el.style.background='#EFE6F3';
+    if(box) { box.style.background='#14213D'; box.style.borderColor='#14213D'; }
+    el.style.borderColor='#14213D';
+    el.style.background='#EEF1F5';
     treatmentSelections = [name];
     return;
   }
@@ -1137,8 +1221,8 @@ function toggleTx(el) {
     if(item.getAttribute('data-tx') === 'No current treatment') {
       item.classList.remove('selected');
       var box = item.querySelector('.check-box');
-      if(box) { box.style.background=''; box.style.borderColor='#DDD6E3'; }
-      item.style.borderColor='#DDD6E3';
+      if(box) { box.style.background=''; box.style.borderColor='#D9DDE3'; }
+      item.style.borderColor='#D9DDE3';
       item.style.background='#FFFFFF';
     }
   });
@@ -1148,14 +1232,14 @@ function toggleTx(el) {
   var box = el.querySelector('.check-box');
   if(el.classList.contains('selected')) {
     if(treatmentSelections.indexOf(name) === -1) treatmentSelections.push(name);
-    el.style.borderColor='#4A235A';
-    el.style.background='#EFE6F3';
-    if(box) { box.style.background='#4A235A'; box.style.borderColor='#4A235A'; }
+    el.style.borderColor='#14213D';
+    el.style.background='#EEF1F5';
+    if(box) { box.style.background='#14213D'; box.style.borderColor='#14213D'; }
   } else {
     treatmentSelections = treatmentSelections.filter(function(s) { return s !== name; });
-    el.style.borderColor='#DDD6E3';
+    el.style.borderColor='#D9DDE3';
     el.style.background='#FFFFFF';
-    if(box) { box.style.background=''; box.style.borderColor='#DDD6E3'; }
+    if(box) { box.style.background=''; box.style.borderColor='#D9DDE3'; }
   }
 }
 
@@ -1165,14 +1249,14 @@ function toggleStyle(el) {
   var box = el.querySelector('.check-box');
   if(el.classList.contains('selected')) {
     if(styleSelections.indexOf(name) === -1) styleSelections.push(name);
-    el.style.borderColor = '#4A235A';
-    el.style.background = '#EFE6F3';
-    if(box) { box.style.background = '#4A235A'; box.style.borderColor = '#4A235A'; }
+    el.style.borderColor = '#14213D';
+    el.style.background = '#EEF1F5';
+    if(box) { box.style.background = '#14213D'; box.style.borderColor = '#14213D'; }
   } else {
     styleSelections = styleSelections.filter(function(s) { return s !== name; });
-    el.style.borderColor = '#DDD6E3';
+    el.style.borderColor = '#D9DDE3';
     el.style.background = '#FFFFFF';
-    if(box) { box.style.background = ''; box.style.borderColor = '#DDD6E3'; }
+    if(box) { box.style.background = ''; box.style.borderColor = '#D9DDE3'; }
   }
 }
 
@@ -1218,12 +1302,26 @@ function updSev(v) {
 
 // SCORE CALC
 function calcQoL() {
-  const q1 = document.getElementById('q1').value;
-  const p1 = document.getElementById('phq1').value;
+  const qolAnswers = Array.from(document.querySelectorAll('.qol-q')).map(function(e) { return e.value; });
+  // Question 8 (worry) counts in both scores, as in the real registry.
+  const p1 = document.getElementById('qol8').value;
   const p2 = document.getElementById('phq2').value;
-  // The demo asks one sample question (0-3), scaled to the 30-point index
-  qolTotal = q1 !== '' ? parseInt(q1) * 10 : 0;
+  // Ten sample questions, each scored 0 to 3, added up to 0 to 30. Blank answers count as 0.
+  qolTotal = qolAnswers.reduce(function(sum, v) { return sum + (v !== '' ? parseInt(v) : 0); }, 0);
   phqTotal = (p1 !== '' ? parseInt(p1) : 0) + (p2 !== '' ? parseInt(p2) : 0);
+}
+
+// Your Symptoms: rating any symptom clears "None of these".
+function symChanged() {
+  symptomsNone = false;
+  var btn = document.getElementById('symNoneBtn');
+  btn.style.background = '#FFFFFF'; btn.style.color = '#14213D'; btn.style.borderColor = '#D9DDE3';
+}
+function chooseNoSymptoms() {
+  document.querySelectorAll('.sym-q').forEach(function(e) { e.value = '0'; });
+  symptomsNone = true;
+  var btn = document.getElementById('symNoneBtn');
+  btn.style.background = '#14213D'; btn.style.color = '#FFFFFF'; btn.style.borderColor = '#14213D';
 }
 
 // SUBMIT
@@ -1263,42 +1361,41 @@ function buildOutput() {
   }
   var treatOut = treatList.length > 0 ? treatList.join(', ') : 'Not selected';
   var onsetOut = document.getElementById('hairOnset') ? document.getElementById('hairOnset').value || 'Not provided' : 'Not provided';
+  // Show the date in plain words, for example March 15, 2024.
+  if(/^\d{4}-\d{2}-\d{2}$/.test(onsetOut)) { var op = onsetOut.split('-'); onsetOut = new Date(op[0], op[1]-1, op[2]).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}); }
 
   // Update hair profile fields in output
   var hpSection = document.getElementById('hairProfileOutput');
   if(hpSection) {
     document.getElementById('outRace').textContent = raceOut;
-    document.getElementById('outStyle').textContent = styleOut;
-    document.getElementById('outTreatment').textContent = treatOut;
     document.getElementById('outOnset').textContent = onsetOut;
   }
 
-  document.getElementById('outDate').textContent = now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) + ' · ' + now.toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit'});
+
+  document.getElementById('outDate').textContent = now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 
   // Symptoms
-  document.getElementById('outSymptoms').textContent = symptoms.length > 0 ? symptoms.join(', ') : 'None reported';
+  var symLevels = ['', 'Mild', 'Moderate', 'Severe', 'Extreme'];
+  var symRated = [], symTotal = 0;
+  document.querySelectorAll('.sym-q').forEach(function(e) {
+    var v = parseInt(e.value) || 0;
+    symTotal += v;
+    if(v > 0) symRated.push(e.getAttribute('data-name') + ' (' + symLevels[v] + ')');
+  });
+  document.getElementById('outSymptoms').textContent = symRated.length > 0 ? symRated.join(', ') : (symptomsNone ? 'None of these' : 'Not answered');
 
   // Severity
-  var sevVal = parseInt(document.getElementById('sev').value) || 0; document.getElementById('outSev').textContent = sevVal + ' / 10';
-
-  // Scalp & Pattern
-  var patternVal = document.getElementById('pattern') ? document.getElementById('pattern').value || 'Not selected' : 'Not selected';
-  document.getElementById('outPattern').textContent = patternVal;
+  // Each symptom is rated 0 to 4, so sixteen symptoms add up to 0 to 64, as in the real registry.
+  document.getElementById('outSev').textContent = symTotal + ' of 64';
+  document.getElementById('outFreq').textContent = document.getElementById('symFreq').value || 'Not answered';
+  document.getElementById('outTrend').textContent = document.getElementById('symTrend').value || 'Not answered';
 
   // QoL
-  const q1v = document.getElementById('q1').value;
-  const qLabels = ['Not at all','A little','Quite a bit','A lot'];
-  document.getElementById('outQ1').textContent = q1v !== '' ? qLabels[parseInt(q1v)] : 'Not answered';
-  const qolAnswered = q1v !== '';
+  const qolAnswered = Array.from(document.querySelectorAll('.qol-q')).some(function(e) { return e.value !== ''; });
   document.getElementById('outQol').textContent = qolAnswered ? qolTotal : '—';
   document.getElementById('outQol2').textContent = qolAnswered ? qolTotal + ' / 30' : 'Not answered';
 
-  // Mood check-in
-  const p1v = document.getElementById('phq1').value;
-  const p2v = document.getElementById('phq2').value;
-  const pLabels = ['Not at all (0)','Several days (1)','More than half (2)','Nearly every day (3)'];
-  document.getElementById('outP1').textContent = p1v !== '' ? pLabels[parseInt(p1v)] : 'Not answered';
-  document.getElementById('outP2').textContent = p2v !== '' ? pLabels[parseInt(p2v)] : 'Not answered';
+  // Emotional wellbeing score: worry plus emotional wellbeing
   document.getElementById('outPhq').textContent = phqTotal;
   document.getElementById('outPhqTotal').textContent = phqTotal + ' / 6';
 
@@ -1314,27 +1411,19 @@ function buildOutput() {
   else if(qolTotal <= 20) { band='Moderate Impact';     cls='b-moderate';    interp='Moderate impact on quality of life'; }
   else if(qolTotal <= 27) { band='Significant Impact';  cls='b-significant'; interp='Significant impact on quality of life'; }
   else                    { band='Severe Impact';       cls='b-severe';      interp='Severe impact on quality of life'; }
-  if(!qolAnswered)        { band='Not answered';        cls='b-minimal';     interp='Quality of life question not answered'; }
+  if(!qolAnswered)        { band='Not answered';        cls='b-minimal';     interp='Quality of life questions not answered'; }
   document.getElementById('outBand').textContent = band;
   document.getElementById('outBand').className = 'score-badge ' + cls;
-  document.getElementById('outInterp').textContent = interp + (qolAnswered ? '. This demo asks one sample question, scaled to the 30-point index.' : '');
+  document.getElementById('outInterp').textContent = interp + (qolAnswered ? '. Ten sample questions, each scored 0 to 3.' : '');
 
-  // Mood badge
+  // Wellbeing badge
   const phqBadge = document.getElementById('outPhqBadge');
-  const phqFlag = document.getElementById('phqFlag');
-  const flagEl = document.getElementById('outFlag');
   if(phqTotal >= 3) {
-    phqBadge.textContent = 'Elevated ≥ 3';
-    phqBadge.style.cssText = 'background:#FDE7E7;color:#B71C1C;';
-    phqFlag.style.display = 'block';
-    flagEl.textContent = 'Mood Check-In ≥ 3 — Flagged for Follow-Up';
-    flagEl.className = 'dv warn';
+    phqBadge.textContent = 'Higher score';
+    phqBadge.style.cssText = 'background:#EEF0F3;color:#14213D;';
   } else {
-    phqBadge.textContent = 'Low Risk';
-    phqBadge.style.cssText = 'background:#E8F5E9;color:#1B5E20;';
-    phqFlag.style.display = 'none';
-    flagEl.textContent = 'None';
-    flagEl.className = 'dv';
+    phqBadge.textContent = 'Lower score';
+    phqBadge.style.cssText = 'background:#EEF0F3;color:#14213D;';
   }
 }
 </script>
